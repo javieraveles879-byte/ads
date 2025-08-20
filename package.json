@@ -1,0 +1,23 @@
+{
+  "name": "meta-business-website",
+  "version": "1.0.0",
+  "description": "Meta Business Help Center - Verification Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "build": "echo 'Static website - no build required'",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "meta",
+    "business",
+    "verification",
+    "website",
+    "static"
+  ],
+  "author": "Meta Business Team",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
+
